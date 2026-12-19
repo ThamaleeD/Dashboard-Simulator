@@ -1,4 +1,4 @@
-# Unseen Attacks dashboard
+# IDS Simulator
 
 An interactive look at why an intrusion detector misses network attacks, and what a simple fix changes.
 Made for COMP 3710 Applied AI, Thompson Rivers University.

@@ -11,7 +11,7 @@ const sans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "34% Missed · Explainable AI for unseen network attacks",
+  title: "IDS Simulator · Explainable AI for unseen network attacks",
   description:
     "An interactive look at why an XGBoost intrusion detector misses unseen attacks on NSL-KDD, and whether its SHAP explanations can still be trusted. COMP 3710, Thompson Rivers University.",
 };

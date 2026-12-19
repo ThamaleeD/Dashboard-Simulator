@@ -27,9 +27,9 @@ export default function Nav() {
         <div className="wrap nav-in">
           <Link href="/" className="brand" aria-label="Home">
             <span className="brand-mark">
-              34<i>%</i>
+              IDS
             </span>
-            <span className="brand-name">Unseen Attacks</span>
+            <span className="brand-name">Simulator</span>
           </Link>
           <nav className="nav-links" aria-label="Main">
             {LINKS.map((l) => (
